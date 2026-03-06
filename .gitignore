@@ -1,1 +1,52 @@
+﻿# --- Secrets / local config ---
 db_config.json
+.env
+*.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- MSAL token cache (legacy Graph auth artefact) ---
+.msal_token_cache.json
+
+# --- Jupyter notebooks ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- pywin32 build outputs ---
+win32/
+win32com/
+
+# --- Test / coverage ---
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Type checking ---
+.mypy_cache/
+.pytype/
+
+# --- VS Code ---
+.vscode/
+*.code-workspace
+
+# --- OS ---
+Thumbs.db
+Desktop.ini
+.DS_Store

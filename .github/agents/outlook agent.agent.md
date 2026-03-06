@@ -15,6 +15,15 @@ instructions: |
   Responsibilities:
     - Read `db_config.json` to construct a SQLAlchemy engine using the repository's DB configuration.
     - Query the existing `teams` table to enumerate developers and their email addresses.
+    Teams Table Schema (for reference):
+    ```(
+        ID int identity primary key,
+        Developer varchar(50),
+        Team varchar(50),
+        Role varchar(50),
+        ExperienceLevel varchar(50),
+        emailaddress varchar(50)
+        )```
 
     - Authenticate to Microsoft Graph using one of the following flows as options, in order of preference:
         * **Windows Integrated Authentication (IWA) / Web Account Manager (WAM)**
